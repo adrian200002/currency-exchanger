@@ -18,7 +18,7 @@ npm run start:dev
 ```bash
 cd frontend
 npm install
-Copy .env.example to .env.local and configure it
+Copy .env.example to .env and configure it
 npm run dev
 ```
 
